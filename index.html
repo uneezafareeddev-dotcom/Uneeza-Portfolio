@@ -1,0 +1,504 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Uneeza Fareed | Full Stack Developer</title>
+  <meta name="description" content="Uneeza Fareed - Full Stack Developer building fast, responsive and complete web solutions from frontend to backend." />
+  <meta name="author" content="Uneeza Fareed" />
+  <meta name="theme-color" content="#0a0a1a" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="preloader" id="preloader">
+    <div class="loader-ring"></div>
+    <span class="loader-text">UF</span>
+  </div>
+
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <header class="navbar" id="navbar">
+    <nav class="nav-container">
+
+      <a href="#hero" class="logo">
+        <span class="logo-mark">UF</span>
+        <span class="logo-text">Uneeza<span class="grad-text">.dev</span></span>
+      </a>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#hero" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#why" class="nav-link">Why Me</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <a href="#contact" class="btn btn-gradient nav-cta">Hire Me</a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="hero">
+
+      <div class="hero-bg">
+        <span class="blob blob-1"></span>
+        <span class="blob blob-2"></span>
+        <span class="blob blob-3"></span>
+        <div class="particles" id="particles"></div>
+        <div class="grid-overlay"></div>
+      </div>
+
+      <div class="container hero-inner">
+
+        <div class="hero-content">
+
+          <span class="badge reveal" data-reveal="fade">
+            <span class="badge-dot"></span> Available for freelance work
+          </span>
+
+          <h1 class="hero-title reveal" data-reveal="up">
+            Hi, I'm <span class="grad-text">Uneeza Fareed</span><br/>
+            <span class="typing-wrap">I build <span class="typing" id="typing"></span></span>
+          </h1>
+
+          <p class="hero-sub reveal" data-reveal="up">
+            I help businesses grow online with fast, responsive and complete web solutions, from frontend to backend.
+          </p>
+
+          <div class="hero-actions reveal" data-reveal="up">
+
+            <a href="#contact" class="btn btn-gradient">
+              <i class="fa-solid fa-paper-plane"></i> Hire Me
+            </a>
+
+            <a href="#projects" class="btn btn-ghost">
+              <i class="fa-solid fa-folder-open"></i> View Projects
+            </a>
+
+            <!-- DOWNLOAD CV BUTTON -->
+            <a href="cv.html" class="btn btn-ghost">
+              <i class="fa-solid fa-download"></i> Download CV
+            </a>
+
+          </div>
+
+          <div class="hero-socials reveal" data-reveal="up">
+
+            <a href="https://github.com/uneezafareeddev-dotcom" target="_blank" rel="noopener" aria-label="GitHub">
+              <i class="fa-brands fa-github"></i>
+            </a>
+
+            <a href="APNA-LINKEDIN-LINK" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+
+          </div>
+
+        </div>
+
+        <div class="hero-visual reveal" data-reveal="zoom">
+
+          <div class="glass-card floating hero-card">
+
+            <div class="card-window-dots">
+              <span></span><span></span><span></span>
+            </div>
+
+            <pre class="code-snippet"><code><span class="c-key">const</span> <span class="c-var">developer</span> = {
+  name: <span class="c-str">'Uneeza Fareed'</span>,
+  role: <span class="c-str">'Full Stack Dev'</span>,
+  stack: [<span class="c-str">'HTML'</span>, <span class="c-str">'CSS'</span>,
+    <span class="c-str">'JS'</span>, <span class="c-str">'PHP'</span>, <span class="c-str">'MySQL'</span>],
+  available: <span class="c-bool">true</span>,
+  hire: () => <span class="c-str">'🚀'</span>,
+};</code></pre>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <a href="#about" class="scroll-indicator">
+        <span class="mouse"><span class="wheel"></span></span>
+        <span class="scroll-text">Scroll</span>
+      </a>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="section about" id="about">
+
+      <div class="container">
+
+        <div class="section-head reveal" data-reveal="up">
+          <span class="eyebrow">Get to know me</span>
+          <h2 class="section-title">About <span class="grad-text">Me</span></h2>
+        </div>
+
+        <div class="about-grid">
+
+          <div class="about-media reveal" data-reveal="left">
+
+            <div class="about-img-wrap">
+              <img src="images/Uneeza.png" alt="Uneeza Fareed - Full Stack Developer" loading="lazy" width="480" height="600" />
+            </div>
+
+          </div>
+
+          <div class="about-content reveal" data-reveal="right">
+
+            <h3>Full Stack Developer based in Pakistan</h3>
+
+            <p>
+              A dedicated web developer specializing in custom websites and web applications, skilled in HTML, CSS, JavaScript, PHP and database management, committed to deliver quality work on time and helping your business succeed online.
+            </p>
+
+            <p>
+              I build complete web solutions, from stunning frontend interfaces to robust backend systems, that help businesses grow online.
+            </p>
+
+            <ul class="about-list">
+
+              <li><i class="fa-solid fa-circle-check"></i> Clean & maintainable code</li>
+              <li><i class="fa-solid fa-circle-check"></i> Mobile-first responsive design</li>
+              <li><i class="fa-solid fa-circle-check"></i> Full stack development</li>
+              <li><i class="fa-solid fa-circle-check"></i> Database management</li>
+              <li><i class="fa-solid fa-circle-check"></i> Performance optimized</li>
+              <li><i class="fa-solid fa-circle-check"></i> Clear communication</li>
+
+            </ul>
+
+            <div class="stats">
+
+              <div class="stat glass-card">
+                <span class="stat-num grad-text" data-count="5">0</span>
+                <span class="grad-text plus">+</span>
+                <p>Projects Done</p>
+              </div>
+
+              <div class="stat glass-card">
+                <span class="stat-num grad-text" data-count="5">0</span>
+                <span class="grad-text plus">+</span>
+                <p>Technologies</p>
+              </div>
+
+              <div class="stat glass-card">
+                <span class="stat-num grad-text">100%</span>
+                <p>Responsive Design</p>
+              </div>
+
+              <div class="stat glass-card">
+                <span class="stat-num grad-text">✓</span>
+                <p>On-Time Delivery</p>
+              </div>
+
+            </div>
+
+            <!-- ABOUT DOWNLOAD CV BUTTON -->
+            <div class="about-actions">
+              <a href="cv.html" class="btn btn-gradient">
+                <i class="fa-solid fa-download"></i> Download CV
+              </a>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+    <section class="section skills" id="skills">
+
+      <div class="container">
+
+        <div class="section-head reveal" data-reveal="up">
+          <span class="eyebrow">What I work with</span>
+          <h2 class="section-title">My <span class="grad-text">Skills</span></h2>
+          <p class="section-desc">Technologies and tools I use to bring products to life.</p>
+        </div>
+
+        <div class="skills-grid" id="skillsGrid"></div>
+
+      </div>
+
+    </section>
+
+
+    <!-- SERVICES SECTION -->
+    <section class="section services" id="services">
+
+      <div class="container">
+
+        <div class="section-head reveal" data-reveal="up">
+          <span class="eyebrow">What I offer</span>
+          <h2 class="section-title">My <span class="grad-text">Services</span></h2>
+          <p class="section-desc">Complete web solutions tailored to your business goals.</p>
+        </div>
+
+        <div class="services-grid" id="servicesGrid"></div>
+
+      </div>
+
+    </section>
+
+
+    <!-- PROJECTS SECTION -->
+    <section class="section projects" id="projects">
+
+      <div class="container">
+
+        <div class="section-head reveal" data-reveal="up">
+          <span class="eyebrow">Recent work</span>
+          <h2 class="section-title">Featured <span class="grad-text">Projects</span></h2>
+          <p class="section-desc">A selection of projects I'm proud to have built.</p>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid"></div>
+
+      </div>
+
+    </section>
+
+
+    <!-- WHY HIRE ME SECTION -->
+    <section class="section why" id="why">
+
+      <div class="container">
+
+        <div class="section-head reveal" data-reveal="up">
+          <span class="eyebrow">The advantage</span>
+          <h2 class="section-title">Why <span class="grad-text">Hire Me</span></h2>
+          <p class="section-desc">What makes working with me different</p>
+        </div>
+
+        <div class="why-grid" id="whyGrid"></div>
+
+      </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section class="section contact" id="contact">
+
+      <div class="container">
+
+        <div class="section-head reveal" data-reveal="up">
+          <span class="eyebrow">Let's talk</span>
+          <h2 class="section-title">Get In <span class="grad-text">Touch</span></h2>
+          <p class="section-desc">Have a project in mind? Let's build something great together.</p>
+        </div>
+
+        <div class="contact-grid">
+
+          <div class="contact-info reveal" data-reveal="left">
+
+            <div class="info-item glass-card">
+
+              <span class="info-icon">
+                <i class="fa-solid fa-envelope"></i>
+              </span>
+
+              <div>
+                <h4>Email</h4>
+                <a href="mailto:uneezafareed.dev@gmail.com">uneezafareed.dev@gmail.com</a>
+              </div>
+
+            </div>
+
+            <div class="info-item glass-card">
+
+              <span class="info-icon">
+                <i class="fa-solid fa-phone"></i>
+              </span>
+
+              <div>
+                <h4>Phone / WhatsApp</h4>
+                <a href="https://wa.me/923121291989" target="_blank" rel="noopener">+92 312 1291989</a>
+              </div>
+
+            </div>
+
+            <div class="info-item glass-card">
+
+              <span class="info-icon">
+                <i class="fa-solid fa-location-dot"></i>
+              </span>
+
+              <div>
+                <h4>Location</h4>
+                <span>Pakistan<br>Available for remote work worldwide</span>
+              </div>
+
+            </div>
+
+            <div class="contact-socials">
+
+              <a href="https://github.com/uneezafareeddev-dotcom" target="_blank" rel="noopener" aria-label="GitHub">
+                <i class="fa-brands fa-github"></i>
+              </a>
+
+              <a href="APNA-LINKEDIN-LINK" target="_blank" rel="noopener" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+
+            </div>
+
+          </div>
+
+
+          <form class="contact-form glass-card reveal" data-reveal="right" id="contactForm" action="https://formspree.io/f/APNA-FORM-ID" method="POST" novalidate>
+
+            <p class="reply-note">I usually reply within 24 hours.</p>
+
+            <div class="field">
+              <input type="text" id="name" name="name" required placeholder=" " />
+              <label for="name">Your Name</label>
+            </div>
+
+            <div class="field">
+              <input type="email" id="email" name="email" required placeholder=" " />
+              <label for="email">Your Email</label>
+            </div>
+
+            <div class="field">
+              <input type="text" id="subject" name="subject" required placeholder=" " />
+              <label for="subject">Subject</label>
+            </div>
+
+            <div class="field">
+              <textarea id="message" name="message" rows="5" required placeholder=" "></textarea>
+              <label for="message">Your Message</label>
+            </div>
+
+            <button type="submit" class="btn btn-gradient btn-block">
+              <i class="fa-solid fa-paper-plane"></i> Send Message
+            </button>
+
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+
+          </form>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+
+    <div class="container footer-inner">
+
+      <div class="footer-col">
+
+        <a href="#hero" class="logo">
+          <span class="logo-mark">UF</span>
+          <span class="logo-text">Uneeza<span class="grad-text">.dev</span></span>
+        </a>
+
+        <p>Full stack developer building complete web solutions, from frontend to backend, for businesses worldwide.</p>
+
+        <div class="footer-socials">
+
+          <a href="https://github.com/uneezafareeddev-dotcom" target="_blank" rel="noopener" aria-label="GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+
+          <a href="APNA-LINKEDIN-LINK" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+
+        </div>
+
+      </div>
+
+
+      <div class="footer-col">
+
+        <h4>Quick Links</h4>
+
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#projects">Projects</a></li>
+        </ul>
+
+      </div>
+
+
+      <div class="footer-col">
+
+        <h4>More</h4>
+
+        <ul>
+          <li><a href="#why">Why Hire Me</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+      </div>
+
+
+      <div class="footer-col">
+
+        <h4>Get In Touch</h4>
+
+        <ul>
+          <li><a href="mailto:uneezafareed.dev@gmail.com">uneezafareed.dev@gmail.com</a></li>
+          <li><span>Pakistan</span></li>
+        </ul>
+
+      </div>
+
+    </div>
+
+
+    <div class="footer-bottom container">
+
+      <p>&copy; <span id="year"></span> Uneeza Fareed. All rights reserved.</p>
+
+      <p>Designed & built with <i class="fa-solid fa-heart grad-text"></i> and clean code</p>
+
+    </div>
+
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+  </footer>
+
+
+  <script src="js/script.js"></script>
+
+</body>
+</html>

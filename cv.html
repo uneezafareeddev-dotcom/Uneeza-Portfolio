@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Uneeza Fareed — Full Stack Web Developer">
+  <title>Uneeza Fareed | Full Stack Web Developer CV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --purple: #24113f;
+      --purple-2: #35175c;
+      --pink: #ec4899;
+      --violet: #a855f7;
+      --ink: #202033;
+      --muted: #666579;
+      --line: #e8e3ef;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: #eeeaf3;
+      color: var(--ink);
+      font-family: Inter, Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .toolbar {
+      display: flex;
+      justify-content: center;
+      padding: 18px;
+    }
+    .print-button {
+      border: 0;
+      border-radius: 999px;
+      padding: 13px 23px;
+      color: #fff;
+      background: linear-gradient(120deg, var(--violet), var(--pink));
+      font: 700 14px Inter, sans-serif;
+      cursor: pointer;
+      box-shadow: 0 8px 22px rgba(168,85,247,.28);
+    }
+    .print-button:hover { transform: translateY(-1px); }
+    .sheet {
+      width: 210mm;
+      height: 297mm;
+      margin: 0 auto 24px;
+      background: #fff;
+      display: grid;
+      grid-template-columns: 65mm 1fr;
+      overflow: hidden;
+      box-shadow: 0 16px 50px rgba(30, 15, 50, .15);
+    }
+    .sidebar {
+      background: linear-gradient(160deg, var(--purple), #1c1031 75%);
+      color: #fff;
+      padding: 10mm 7mm 8mm;
+      min-width: 0;
+    }
+    .initials {
+      width: 15mm; height: 15mm;
+      display: grid; place-items: center;
+      border: 1px solid rgba(255,255,255,.35);
+      border-radius: 5mm;
+      color: #fff;
+      font-weight: 800;
+      font-size: 17px;
+      letter-spacing: 1px;
+      margin-bottom: 6mm;
+      background: linear-gradient(135deg, rgba(168,85,247,.55), rgba(236,72,153,.3));
+    }
+    .name {
+      font-size: 23px;
+      line-height: 1.08;
+      font-weight: 800;
+      letter-spacing: -.7px;
+      margin: 0 0 5px;
+    }
+    .role {
+      color: #e8c9ff;
+      font-size: 10px;
+      font-weight: 600;
+      line-height: 1.4;
+      margin: 0 0 5mm;
+    }
+    .side-section { margin-top: 3.7mm; }
+    .side-heading {
+      color: #f6b8df;
+      font-size: 9px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      font-weight: 800;
+      margin: 0 0 2mm;
+      padding-bottom: 1.3mm;
+      border-bottom: 1px solid rgba(255,255,255,.2);
+    }
+    .side-text, .side-list li {
+      font-size: 8.15px;
+      line-height: 1.48;
+      color: #eee8f7;
+      overflow-wrap: anywhere;
+    }
+    .side-list { list-style: none; padding: 0; margin: 0; }
+    .side-list li { margin: 0 0 0.8mm; }
+    .skill-label {
+      color: #fff;
+      font-size: 8px;
+      font-weight: 700;
+      margin: 0 0 1.3mm;
+    }
+    .skill-group { margin-bottom: 1.6mm; }
+    .side-link {
+      color: #fff;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(236,72,153,.7);
+      overflow-wrap: anywhere;
+    }
+    .side-link:hover { color: #ffc4e6; }
+    .portfolio-link {
+      display: inline-block;
+      font-size: 6.25px;
+      line-height: 1.35;
+      letter-spacing: -.18px;
+      white-space: nowrap;
+      overflow-wrap: normal;
+    }
+    .main {
+      padding: 12mm 10mm 9mm 9mm;
+      min-width: 0;
+    }
+    .topline {
+      height: 2px;
+      width: 24mm;
+      background: linear-gradient(90deg, var(--violet), var(--pink));
+      margin: 1mm 0 5mm;
+    }
+    .section { margin: 0 0 5.2mm; }
+    .section-title {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      color: var(--purple);
+      font-size: 10.2px;
+      letter-spacing: 1.25px;
+      text-transform: uppercase;
+      font-weight: 800;
+      margin: 0 0 2.8mm;
+    }
+    .section-title::after {
+      content: "";
+      height: 1px;
+      background: var(--line);
+      flex: 1;
+      margin-top: 2px;
+    }
+    .summary {
+      font-size: 8.45px;
+      line-height: 1.52;
+      color: #4c4a5e;
+      margin: 0;
+    }
+    .project { margin: 0 0 3.5mm; }
+    .project-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 5px;
+      margin-bottom: 1mm;
+    }
+    .project h3 {
+      margin: 0;
+      font-size: 9.2px;
+      color: #24113f;
+      font-weight: 800;
+      line-height: 1.25;
+    }
+    .project a {
+      color: #8b36c8;
+      font-size: 7.25px;
+      font-weight: 700;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .project p {
+      margin: 0 0 1mm;
+      color: #555367;
+      font-size: 8px;
+      line-height: 1.38;
+    }
+    .tech {
+      color: #8a4ab8 !important;
+      font-size: 7.35px !important;
+      font-weight: 700;
+    }
+    .edu-item { margin-bottom: 2.8mm; }
+    .edu-item h3 {
+      margin: 0 0 .7mm;
+      font-size: 8.7px;
+      color: #29223b;
+      font-weight: 800;
+      line-height: 1.25;
+    }
+    .edu-item p {
+      margin: 0;
+      font-size: 7.9px;
+      color: #666579;
+      line-height: 1.35;
+    }
+    .training-line {
+      margin: 0 0 1.7mm;
+      font-size: 8px;
+      line-height: 1.4;
+      color: #29223b;
+      font-weight: 600;
+    }
+    @media screen and (max-width: 760px) {
+      .sheet { transform-origin: top left; margin-left: 0; }
+      body { overflow-x: auto; }
+    }
+    @page { size: A4; margin: 0; }
+    @media print {
+      html, body {
+        width: 210mm;
+        height: 297mm;
+        max-height: 297mm;
+        overflow: hidden !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        background: #fff !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+      .toolbar { display: none !important; }
+      .sheet {
+        width: 210mm;
+        height: 297mm;
+        max-height: 297mm;
+        overflow: hidden !important;
+        margin: 0 !important;
+        box-shadow: none !important;
+        page-break-after: avoid !important;
+        break-after: avoid-page !important;
+      }
+      a { color: inherit; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <button class="print-button" type="button" onclick="window.print()">↓ &nbsp; Download CV as PDF</button>
+  </div>
+
+  <main class="sheet">
+    <aside class="sidebar">
+      <div class="initials">UF</div>
+      <h1 class="name">Uneeza<br>Fareed</h1>
+      <p class="role">Full Stack Web Developer</p>
+      <p class="side-text" style="margin-top:-4mm; margin-bottom:4mm;">
+        <strong style="color:#f6b8df;">Portfolio</strong><br>
+        <a class="side-link portfolio-link" href="https://uneeza-portfolio.vercel.app" target="_blank" rel="noopener">uneezafareeddev-dotcom.github.io/Uneeeza-Portfolio</a>
+      </p>
+
+      <section class="side-section">
+        <h2 class="side-heading">Contact</h2>
+        <ul class="side-list">
+          <li>Karachi, Pakistan</li>
+          <li><a class="side-link" href="mailto:uneezafareed.dev@gmail.com">uneezafareed.dev@gmail.com</a></li>
+          <li style="margin-top:2mm;">GitHub<br><a class="side-link" href="https://github.com/uneezafareeddev-dotcom" target="_blank" rel="noopener">github.com/uneezafareeddev-dotcom</a></li>
+        </ul>
+      </section>
+
+      <section class="side-section">
+        <h2 class="side-heading">Technical Skills</h2>
+        <div class="skill-group">
+          <p class="skill-label">Front-End</p>
+          <p class="side-text">HTML5, CSS3, JavaScript, Responsive Design</p>
+        </div>
+        <div class="skill-group">
+          <p class="skill-label">Back-End</p>
+          <p class="side-text">PHP, Python, MySQL</p>
+        </div>
+        <div class="skill-group">
+          <p class="skill-label">Currently Learning</p>
+          <p class="side-text">C#, .NET</p>
+        </div>
+        <div class="skill-group">
+          <p class="skill-label">Tools</p>
+          <p class="side-text">Git, GitHub, VS Code</p>
+        </div>
+        <div class="skill-group">
+          <p class="skill-label">Soft Skills</p>
+          <p class="side-text">Problem Solving, Teamwork, Quick Learning</p>
+        </div>
+      </section>
+
+      <section class="side-section">
+        <h2 class="side-heading">Languages</h2>
+        <ul class="side-list">
+          <li>Urdu — Native</li>
+          <li>English — Basic</li>
+        </ul>
+      </section>
+    </aside>
+
+    <div class="main">
+      <div class="topline"></div>
+
+      <section class="section">
+        <h2 class="section-title">Professional Summary</h2>
+        <p class="summary">Full Stack Web Developer trained at Aptech Institute, currently in the second year of a 3-year Software Engineering Diploma. Builds complete responsive websites from front-end design to PHP and MySQL back-end, with 4 live projects deployed online including a music streaming web application and business websites for fashion and restaurant brands.</p>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title">Selected Projects</h2>
+
+        <article class="project">
+          <div class="project-head">
+            <h3>MusicFlex</h3>
+            <a href="https://musicflex.free.nf" target="_blank" rel="noopener">Live Project ↗</a>
+          </div>
+          <p>Built a music streaming web application with user accounts and dynamic back-end.</p>
+          <p class="tech">Tech: PHP, MySQL, HTML, CSS, JavaScript</p>
+        </article>
+
+        <article class="project">
+          <div class="project-head">
+            <h3>Closet by Uneeza Fareed</h3>
+            <a href="https://uneezafareeddev-dotcom.github.io/Closet-by-Uneeza-Fareed/" target="_blank" rel="noopener">Live Project ↗</a>
+          </div>
+          <p>Designed a fashion storefront website with clean product layout for a clothing brand.</p>
+          <p class="tech">Tech: HTML, CSS, JavaScript</p>
+        </article>
+
+        <article class="project">
+          <div class="project-head">
+            <h3>The Spice Route</h3>
+            <a href="https://uneezafareeddev-dotcom.github.io/The-Spice-Route/" target="_blank" rel="noopener">Live Project ↗</a>
+          </div>
+          <p>Developed a restaurant website with menu sections and fully responsive design.</p>
+          <p class="tech">Tech: HTML, CSS, JavaScript</p>
+        </article>
+
+        <article class="project">
+          <div class="project-head">
+            <h3>Birthday Website</h3>
+            <a href="https://uneezafareeddev-dotcom.github.io/Birthday_website/" target="_blank" rel="noopener">Live Project ↗</a>
+          </div>
+          <p>Created an interactive birthday website with animations and engaging user experience.</p>
+          <p class="tech">Tech: HTML, CSS, JavaScript</p>
+        </article>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title">Education</h2>
+        <div class="edu-item">
+          <h3>3-Year Software Engineering Diploma — Aptech Institute</h3>
+          <p>Ongoing · First year completed; currently in Second Year</p>
+        </div>
+        <div class="edu-item">
+          <h3>Intermediate — Sir Syed Government Girls College, Nazimabad</h3>
+        </div>
+        <div class="edu-item">
+          <h3>Matriculation — ASRA Public School</h3>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title">Training</h2>
+        <p class="training-line"><strong>Front-End Development</strong> — Aptech Institute</p>
+        <p class="training-line"><strong>Back-End Development</strong> — Aptech Institute</p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
